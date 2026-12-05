@@ -110,6 +110,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0022-generate-parentheses](https://github.com/JivanGawade/DSA/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/JivanGawade/DSA/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/JivanGawade/DSA/tree/master/0067-add-binary) |
+| [0242-valid-anagram](https://github.com/JivanGawade/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/JivanGawade/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/JivanGawade/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
@@ -170,6 +171,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0141-linked-list-cycle](https://github.com/JivanGawade/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/JivanGawade/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/JivanGawade/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0242-valid-anagram](https://github.com/JivanGawade/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/JivanGawade/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/JivanGawade/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/JivanGawade/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -182,6 +184,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/JivanGawade/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/JivanGawade/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/JivanGawade/DSA/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/JivanGawade/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/JivanGawade/DSA/tree/master/0347-top-k-frequent-elements) |
