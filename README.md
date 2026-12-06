@@ -47,6 +47,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1929-concatenation-of-array](https://github.com/JivanGawade/DSA/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/JivanGawade/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2326-spiral-matrix-iv](https://github.com/JivanGawade/DSA/tree/master/2326-spiral-matrix-iv) |
 ## Binary Search
 |  |
@@ -79,6 +80,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0973-k-closest-points-to-origin](https://github.com/JivanGawade/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1486-xor-operation-in-an-array](https://github.com/JivanGawade/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/JivanGawade/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2235-add-two-integers](https://github.com/JivanGawade/DSA/tree/master/2235-add-two-integers) |
 ## Newton's Method
 |  |
@@ -162,6 +164,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/JivanGawade/DSA/tree/master/0258-add-digits) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -180,6 +183,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1207-unique-number-of-occurrences](https://github.com/JivanGawade/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/JivanGawade/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 ## Sorting
 |  |
 | ------- |
@@ -369,6 +373,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0912-sort-an-array](https://github.com/JivanGawade/DSA/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/JivanGawade/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -540,4 +545,12 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/JivanGawade/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 <!---LeetCode Topics End-->
