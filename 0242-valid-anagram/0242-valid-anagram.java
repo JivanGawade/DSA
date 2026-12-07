@@ -4,18 +4,19 @@ class Solution {
             return false;
         }
         
-        int[] freq = new int[26];
+        HashMap<Character, Integer> map = new HashMap<>();
         for (int i = 0; i < s.length(); i++) {
-            freq[s.charAt(i) - 'a']++;
-            freq[t.charAt(i) - 'a']--;
+            char c = s.charAt(i);
+            map.put(c, map.getOrDefault(c, 0) + 1);
         }
-        for (int count : freq) {
-            if (count != 0) {
+        for (int i = 0; i < t.length(); i++) {
+            char c = t.charAt(i);
+            int count = map.getOrDefault(c, 0);
+            if (count == 0) {
                 return false;
             }
+            map.put(c, count - 1);
         }
-        
         return true;
     }
 }
-   
