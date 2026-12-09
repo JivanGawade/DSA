@@ -49,6 +49,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2326-spiral-matrix-iv](https://github.com/JivanGawade/DSA/tree/master/2326-spiral-matrix-iv) |
+| [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## Binary Search
 |  |
 | ------- |
@@ -105,6 +106,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0861-score-after-flipping-matrix](https://github.com/JivanGawade/DSA/tree/master/0861-score-after-flipping-matrix) |
 | [1486-xor-operation-in-an-array](https://github.com/JivanGawade/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/JivanGawade/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## String
 |  |
 | ------- |
@@ -117,6 +119,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/JivanGawade/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/JivanGawade/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+| [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -185,6 +188,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/JivanGawade/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
+| [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## Sorting
 |  |
 | ------- |
@@ -375,6 +379,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/JivanGawade/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
+| [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
