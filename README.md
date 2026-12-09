@@ -110,6 +110,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/JivanGawade/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/JivanGawade/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/JivanGawade/DSA/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/JivanGawade/DSA/tree/master/0038-count-and-say) |
@@ -172,6 +173,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/JivanGawade/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/JivanGawade/DSA/tree/master/0041-first-missing-positive) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/JivanGawade/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/JivanGawade/DSA/tree/master/0138-copy-list-with-random-pointer) |
@@ -536,6 +538,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/JivanGawade/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0658-find-k-closest-elements](https://github.com/JivanGawade/DSA/tree/master/0658-find-k-closest-elements) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/JivanGawade/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Data Stream
