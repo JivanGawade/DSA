@@ -10,6 +10,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0035-search-insert-position](https://github.com/JivanGawade/DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/JivanGawade/DSA/tree/master/0041-first-missing-positive) |
 | [0054-spiral-matrix](https://github.com/JivanGawade/DSA/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/JivanGawade/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/JivanGawade/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/JivanGawade/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/JivanGawade/DSA/tree/master/0085-maximal-rectangle) |
@@ -70,6 +71,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0007-reverse-integer](https://github.com/JivanGawade/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/JivanGawade/DSA/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/JivanGawade/DSA/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/JivanGawade/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/JivanGawade/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/JivanGawade/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/JivanGawade/DSA/tree/master/0231-power-of-two) |
