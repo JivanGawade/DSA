@@ -192,6 +192,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/JivanGawade/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/JivanGawade/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/JivanGawade/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## Sorting
 |  |
@@ -362,6 +363,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0938-range-sum-of-bst](https://github.com/JivanGawade/DSA/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/JivanGawade/DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/JivanGawade/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/JivanGawade/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -437,6 +439,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/JivanGawade/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/JivanGawade/DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/JivanGawade/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/JivanGawade/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
 | ------- |
@@ -472,6 +475,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/JivanGawade/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/JivanGawade/DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/JivanGawade/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/JivanGawade/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Cartesian Tree
 |  |
 | ------- |
@@ -489,6 +493,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0530-minimum-absolute-difference-in-bst](https://github.com/JivanGawade/DSA/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/JivanGawade/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/JivanGawade/DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/JivanGawade/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Lifting
 |  |
 | ------- |
