@@ -573,4 +573,8 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Database
+|  |
+| ------- |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/JivanGawade/DSA/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 <!---LeetCode Topics End-->
