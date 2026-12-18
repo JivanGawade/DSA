@@ -21,6 +21,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0119-pascals-triangle-ii](https://github.com/JivanGawade/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/JivanGawade/DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/JivanGawade/DSA/tree/master/0137-single-number-ii) |
+| [0198-house-robber](https://github.com/JivanGawade/DSA/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/JivanGawade/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0260-single-number-iii](https://github.com/JivanGawade/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/JivanGawade/DSA/tree/master/0268-missing-number) |
@@ -133,6 +134,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0085-maximal-rectangle](https://github.com/JivanGawade/DSA/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/JivanGawade/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/JivanGawade/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/JivanGawade/DSA/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/JivanGawade/DSA/tree/master/0509-fibonacci-number) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/JivanGawade/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Backtracking
