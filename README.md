@@ -78,6 +78,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0066-plus-one](https://github.com/JivanGawade/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/JivanGawade/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/JivanGawade/DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/JivanGawade/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/JivanGawade/DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/JivanGawade/DSA/tree/master/0268-missing-number) |
@@ -133,6 +134,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | ------- |
 | [0022-generate-parentheses](https://github.com/JivanGawade/DSA/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/JivanGawade/DSA/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/JivanGawade/DSA/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/JivanGawade/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/JivanGawade/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -596,5 +598,6 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/JivanGawade/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
