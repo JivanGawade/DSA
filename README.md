@@ -11,6 +11,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0035-search-insert-position](https://github.com/JivanGawade/DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/JivanGawade/DSA/tree/master/0041-first-missing-positive) |
 | [0054-spiral-matrix](https://github.com/JivanGawade/DSA/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/JivanGawade/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/JivanGawade/DSA/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/JivanGawade/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/JivanGawade/DSA/tree/master/0078-subsets) |
@@ -135,6 +136,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | ------- |
 | [0022-generate-parentheses](https://github.com/JivanGawade/DSA/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/JivanGawade/DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/JivanGawade/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/JivanGawade/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/JivanGawade/DSA/tree/master/0085-maximal-rectangle) |
@@ -161,6 +163,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/JivanGawade/DSA/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/JivanGawade/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/JivanGawade/DSA/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/JivanGawade/DSA/tree/master/0085-maximal-rectangle) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/JivanGawade/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
