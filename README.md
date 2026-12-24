@@ -135,6 +135,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0242-valid-anagram](https://github.com/JivanGawade/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/JivanGawade/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/JivanGawade/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/JivanGawade/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
 ## Dynamic Programming
@@ -156,6 +157,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0746-min-cost-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/JivanGawade/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/JivanGawade/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/JivanGawade/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/JivanGawade/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/JivanGawade/DSA/tree/master/2786-visit-array-positions-to-maximize-score) |
 ## Backtracking
