@@ -30,6 +30,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0260-single-number-iii](https://github.com/JivanGawade/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/JivanGawade/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/JivanGawade/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/JivanGawade/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/JivanGawade/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/JivanGawade/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/JivanGawade/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -70,6 +71,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0222-count-complete-tree-nodes](https://github.com/JivanGawade/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/JivanGawade/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/JivanGawade/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/JivanGawade/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/JivanGawade/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/JivanGawade/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0441-arranging-coins](https://github.com/JivanGawade/DSA/tree/master/0441-arranging-coins) |
@@ -151,6 +153,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0119-pascals-triangle-ii](https://github.com/JivanGawade/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/JivanGawade/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/JivanGawade/DSA/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/JivanGawade/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/JivanGawade/DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/JivanGawade/DSA/tree/master/0509-fibonacci-number) |
@@ -643,4 +646,8 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/JivanGawade/DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
