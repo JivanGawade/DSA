@@ -60,6 +60,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [2183-count-array-pairs-divisible-by-k](https://github.com/JivanGawade/DSA/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2326-spiral-matrix-iv](https://github.com/JivanGawade/DSA/tree/master/2326-spiral-matrix-iv) |
 | [2506-count-pairs-of-similar-strings](https://github.com/JivanGawade/DSA/tree/master/2506-count-pairs-of-similar-strings) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/JivanGawade/DSA/tree/master/2786-visit-array-positions-to-maximize-score) |
 ## Binary Search
 |  |
 | ------- |
@@ -154,6 +155,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [1137-n-th-tribonacci-number](https://github.com/JivanGawade/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/JivanGawade/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/JivanGawade/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/JivanGawade/DSA/tree/master/2786-visit-array-positions-to-maximize-score) |
 ## Backtracking
 |  |
 | ------- |
