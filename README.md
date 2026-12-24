@@ -36,6 +36,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/JivanGawade/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/JivanGawade/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/JivanGawade/DSA/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/JivanGawade/DSA/tree/master/0503-next-greater-element-ii) |
 | [0645-set-mismatch](https://github.com/JivanGawade/DSA/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/JivanGawade/DSA/tree/master/0654-maximum-binary-tree) |
@@ -150,6 +151,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0198-house-robber](https://github.com/JivanGawade/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/JivanGawade/DSA/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/JivanGawade/DSA/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/JivanGawade/DSA/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/JivanGawade/DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -163,6 +165,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0078-subsets](https://github.com/JivanGawade/DSA/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/JivanGawade/DSA/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -629,8 +632,13 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/JivanGawade/DSA/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/JivanGawade/DSA/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
