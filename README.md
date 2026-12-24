@@ -607,6 +607,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0584-find-customer-referee](https://github.com/JivanGawade/DSA/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/JivanGawade/DSA/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/JivanGawade/DSA/tree/master/1068-product-sales-analysis-i) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/JivanGawade/DSA/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/JivanGawade/DSA/tree/master/1148-article-views-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/JivanGawade/DSA/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/JivanGawade/DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
