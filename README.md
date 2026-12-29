@@ -136,6 +136,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0067-add-binary](https://github.com/JivanGawade/DSA/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/JivanGawade/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
+| [0516-longest-palindromic-subsequence](https://github.com/JivanGawade/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/JivanGawade/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/JivanGawade/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/JivanGawade/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -158,6 +159,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0322-coin-change](https://github.com/JivanGawade/DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/JivanGawade/DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/JivanGawade/DSA/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/JivanGawade/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/JivanGawade/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/JivanGawade/DSA/tree/master/1143-longest-common-subsequence) |
