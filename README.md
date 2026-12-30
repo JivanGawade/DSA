@@ -134,6 +134,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0038-count-and-say](https://github.com/JivanGawade/DSA/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/JivanGawade/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/JivanGawade/DSA/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/JivanGawade/DSA/tree/master/0072-edit-distance) |
 | [0242-valid-anagram](https://github.com/JivanGawade/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
 | [0516-longest-palindromic-subsequence](https://github.com/JivanGawade/DSA/tree/master/0516-longest-palindromic-subsequence) |
@@ -150,6 +151,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0063-unique-paths-ii](https://github.com/JivanGawade/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/JivanGawade/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/JivanGawade/DSA/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/JivanGawade/DSA/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/JivanGawade/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/JivanGawade/DSA/tree/master/0119-pascals-triangle-ii) |
