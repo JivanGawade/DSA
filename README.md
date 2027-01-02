@@ -139,6 +139,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0257-binary-tree-paths](https://github.com/JivanGawade/DSA/tree/master/0257-binary-tree-paths) |
 | [0516-longest-palindromic-subsequence](https://github.com/JivanGawade/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/JivanGawade/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1092-shortest-common-supersequence](https://github.com/JivanGawade/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/JivanGawade/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/JivanGawade/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/JivanGawade/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
@@ -163,6 +164,7 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 | [0509-fibonacci-number](https://github.com/JivanGawade/DSA/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/JivanGawade/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/JivanGawade/DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [1092-shortest-common-supersequence](https://github.com/JivanGawade/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1137-n-th-tribonacci-number](https://github.com/JivanGawade/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/JivanGawade/DSA/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/JivanGawade/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -661,5 +663,6 @@ Data Structures and Algorithms (DSA) problem-solving portfolio. Contains optimiz
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [1092-shortest-common-supersequence](https://github.com/JivanGawade/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/JivanGawade/DSA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
